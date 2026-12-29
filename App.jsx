@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 
-import Navbar from "./components/Navbar";
-import Dashboard from "./components/Dashboard";
-import RescueForm from "./components/RescueForm";
-import RescueList from "./components/RescueList";
+import Navbar from "./Navbar.jsx";
+import Dashboard from "./Dashboard.jsx";
+import RescueForm from "./RescueForm.jsx";
+import RescueList from "./RescueList.jsx";
 
 import "./App.css";
 
